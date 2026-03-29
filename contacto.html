@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huella Vital | Contacto</title>
+  <meta name="description" content="Canal de contacto de Huella Vital con formulario, correo, teléfono y enlace a GitHub.">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo.png" alt="Logo de Huella Vital">
+        <div>
+          <span>Huella Vital</span>
+          <small>Cuidado veterinario y bienestar animal</small>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="index.html#inicio">Inicio</a>
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#perros">Perros</a>
+        <a href="index.html#gatos">Gatos</a>
+        <a href="index.html#alimentacion">Alimentación</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-space contact-hero">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Canal de atención</p>
+          <h1>Contáctanos</h1>
+          <p>
+            Usa este espacio para enviar un mensaje, abrir tu cliente de correo electrónico,
+            consultar el número de contacto o reemplazar el enlace del repositorio por el tuyo.
+          </p>
+          <div class="contact-cards">
+            <article class="contact-card">
+              <h2>Correo electrónico</h2>
+              <p><a href="mailto:contacto@huellavitalvet.com">contacto@huellavitalvet.com</a></p>
+            </article>
+            <article class="contact-card">
+              <h2>Teléfono</h2>
+              <p><a href="tel:+573001234567">+57 300 123 4567</a></p>
+            </article>
+            <article class="contact-card">
+              <h2>GitHub</h2>
+              <p><a href="https://github.com/tu-usuario/huella-vital" target="_blank" rel="noopener noreferrer">https://github.com/tu-usuario/huella-vital</a></p>
+            </article>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <h2>Enviar mensaje</h2>
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+          <label for="correo">Correo</label>
+          <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+
+          <label for="asunto">Asunto</label>
+          <input type="text" id="asunto" name="asunto" placeholder="Consulta o mensaje" required>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribe aquí tu mensaje" required></textarea>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Enviar correo</button>
+            <a class="btn btn-secondary" href="mailto:contacto@huellavitalvet.com">Abrir correo directo</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Huella Vital</h3>
+        <p>Canal de contacto para orientación general, consultas y personalización del sitio.</p>
+      </div>
+      <div>
+        <h3>Navegación</h3>
+        <ul>
+          <li><a href="index.html#servicios">Servicios</a></li>
+          <li><a href="index.html#perros">Perros</a></li>
+          <li><a href="index.html#gatos">Gatos</a></li>
+          <li><a href="index.html#alimentacion">Alimentación</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Datos rápidos</h3>
+        <p><a href="mailto:contacto@huellavitalvet.com">contacto@huellavitalvet.com</a></p>
+        <p><a href="tel:+573001234567">+57 300 123 4567</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Huella Vital. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="contacto.js"></script>
+</body>
+</html>

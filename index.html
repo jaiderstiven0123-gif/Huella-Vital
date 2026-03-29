@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Huella Vital | Bienestar veterinario</title>
+  <meta name="description" content="Portal veterinario con información sobre razas de perros y gatos, alimentación y bienestar animal.">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logo.png" alt="Logo de Huella Vital">
+        <div>
+          <span>Huella Vital</span>
+          <small>Cuidado veterinario y bienestar animal</small>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#perros">Perros</a>
+        <a href="#gatos">Gatos</a>
+        <a href="#alimentacion">Alimentación</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-space">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Atención, orientación y cuidado responsable</p>
+          <h1>Bienestar integral para perros y gatos en un solo lugar</h1>
+          <p>
+            En Huella Vital encontrarás información clara sobre razas, hábitos de alimentación,
+            cuidados básicos y señales de bienestar para acompañar cada etapa de la vida de tu mascota.
+          </p>
+          <div class="action-row">
+            <a class="btn btn-primary" href="#perros">Explorar razas de perros</a>
+            <a class="btn btn-secondary" href="#gatos">Explorar razas de gatos</a>
+            <a class="btn btn-outline" href="contacto.html">Ir a contacto</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img src="assets/images/logo.png" alt="Símbolo veterinario de Huella Vital">
+          <div class="hero-card-content">
+            <h2>Guía veterinaria práctica</h2>
+            <p>Contenido organizado para consultar razas, rasgos generales, recomendaciones de alimentación y datos de contacto.</p>
+            <ul>
+              <li>Razas caninas</li>
+              <li>Razas felinas</li>
+              <li>Cuidados esenciales</li>
+              <li>Contacto directo</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space muted-section" id="servicios">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Servicios y orientación</p>
+          <h2>Áreas clave del acompañamiento veterinario</h2>
+        </div>
+        <div class="cards-grid">
+          <article class="info-card">
+            <h3>Consulta preventiva</h3>
+            <p>Revisión periódica del estado general, control de peso, observación de piel, pelaje, ojos y comportamiento.</p>
+          </article>
+          <article class="info-card">
+            <h3>Vacunación y seguimiento</h3>
+            <p>Organización del esquema vacunal y control del crecimiento según la etapa de vida de cada mascota.</p>
+          </article>
+          <article class="info-card">
+            <h3>Nutrición y hábitos</h3>
+            <p>Orientación sobre raciones, hidratación, frecuencia de alimentación y selección de alimentos balanceados.</p>
+          </article>
+          <article class="info-card">
+            <h3>Bienestar diario</h3>
+            <p>Rutinas de juego, enriquecimiento, higiene, ejercicio y observación de señales de confort o estrés.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-space" id="informacion">
+      <div class="container text-grid">
+        <article class="text-panel">
+          <div class="section-heading left">
+            <p class="eyebrow">Información general</p>
+            <h2>Cuidados básicos para una vida saludable</h2>
+          </div>
+          <p>
+            El bienestar veterinario no depende solo de la atención clínica. También incluye una alimentación adecuada,
+            actividad física regular, control sanitario, descanso suficiente y un entorno seguro. En perros y gatos,
+            la observación diaria permite detectar cambios tempranos en apetito, energía, hidratación o comportamiento.
+          </p>
+          <p>
+            Mantener rutinas claras facilita la adaptación, mejora el vínculo con la familia y contribuye a una mejor calidad de vida.
+            Por eso, esta página reúne apartados específicos para consultar razas, revisar rasgos comunes y conocer pautas generales de cuidado.
+          </p>
+        </article>
+        <aside class="list-panel">
+          <h3>Puntos esenciales de seguimiento</h3>
+          <ol>
+            <li>Agua limpia disponible durante todo el día.</li>
+            <li>Alimento balanceado según edad, tamaño y nivel de actividad.</li>
+            <li>Visitas periódicas de control.</li>
+            <li>Espacios limpios, seguros y con enriquecimiento.</li>
+            <li>Observación de cambios en apetito, heces, sueño o ánimo.</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-space muted-section" id="perros">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Razas caninas</p>
+          <h2>Conoce algunas razas de perros</h2>
+          <p>Haz clic en cada botón para ver una sola raza a la vez con su imagen, características y alimentación sugerida.</p>
+        </div>
+        <div class="breed-selector" id="dog-buttons"></div>
+        <article class="breed-display" id="dog-display"></article>
+      </div>
+    </section>
+
+    <section class="section-space" id="gatos">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Razas felinas</p>
+          <h2>Conoce algunas razas de gatos</h2>
+          <p>Selecciona una raza para mostrar su contenido en pantalla sin cargar todas las imágenes al mismo tiempo.</p>
+        </div>
+        <div class="breed-selector" id="cat-buttons"></div>
+        <article class="breed-display" id="cat-display"></article>
+      </div>
+    </section>
+
+    <section class="section-space muted-section" id="alimentacion">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Guía de alimentación</p>
+          <h2>Recomendaciones generales de nutrición</h2>
+        </div>
+        <div class="nutrition-grid">
+          <article class="nutrition-card">
+            <h3>Perros</h3>
+            <ul>
+              <li>Alimento completo y balanceado según etapa de vida.</li>
+              <li>Porciones definidas por peso corporal y actividad diaria.</li>
+              <li>Evitar cambios bruscos de dieta sin transición.</li>
+              <li>Combinar nutrición, ejercicio y control del peso.</li>
+            </ul>
+          </article>
+          <article class="nutrition-card">
+            <h3>Gatos</h3>
+            <ul>
+              <li>Preferir alimentos formulados para felinos.</li>
+              <li>Mantener acceso permanente a agua fresca.</li>
+              <li>Observar apetito, tolerancia digestiva y condición corporal.</li>
+              <li>Usar raciones ajustadas a edad, esterilización y actividad.</li>
+            </ul>
+          </article>
+          <article class="nutrition-card full-width">
+            <h3>Buenas prácticas</h3>
+            <p>
+              La alimentación debe individualizarse. La edad, el tamaño, el nivel de actividad y la condición corporal influyen directamente
+              en la cantidad y tipo de alimento. Ante cambios de apetito, pérdida de peso, vómito frecuente o diarrea persistente,
+              conviene solicitar una valoración profesional.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Huella Vital</h3>
+        <p>Información orientada al bienestar, la nutrición y el cuidado responsable de perros y gatos.</p>
+      </div>
+      <div>
+        <h3>Accesos rápidos</h3>
+        <ul>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#perros">Perros</a></li>
+          <li><a href="#gatos">Gatos</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Contacto</h3>
+        <p><a href="mailto:contacto@huellavitalvet.com">contacto@huellavitalvet.com</a></p>
+        <p><a href="tel:+573001234567">+57 300 123 4567</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Huella Vital. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
