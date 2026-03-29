@@ -48,8 +48,7 @@ En `contacto.html` son ficticios profe, por si las dudas.
 
 ### Enlace del repositorio
 
-```[html
-https://github.com/tu-usuario/huella-vital](https://github.com/jaiderstiven0123-gif/Huella-Vital)
+```https://github.com/jaiderstiven0123-gif/Huella-Vital
 ```
 
 ### Imágenes de animales
